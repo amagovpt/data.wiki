@@ -2,9 +2,9 @@
 Este Código de Conduta estabelece os princípios orientadores da participação na Comunidade de Prática de Dados Abertos. Pretende assegurar um ambiente colaborativo, respeitador, inclusivo e produtivo, onde todos os membros se sintam valorizados e motivados a contribuir para o ecossistema de Dados Abertos e para a modernização digital da administração pública.
 
 **1. Princípios fundamentais**
-* **Respeito mútuo. **Todos os membros devem tratar-se com cortesia, consideração e empatia, independentemente da função, instituição ou experiência.
+* **Respeito mútuo.** Todos os membros devem tratar-se com cortesia, consideração e empatia, independentemente da função, instituição ou experiência.
 * **Colaboração ativa.** Incentivamos a participação ativa, a escuta atenta e a contribuição construtiva para o bem comum.
-* **Ambiente seguro e inclusivo. **Este espaço é aberto a todas as pessoas, independentemente de género, etnia, religião, idade, orientação sexual, deficiência ou background técnico.
+* **Ambiente seguro e inclusivo.** Este espaço é aberto a todas as pessoas, independentemente de género, etnia, religião, idade, orientação sexual, deficiência ou background técnico.
 * **Transparência e partilha.** Valorizamos e promovemos a documentação aberta, a partilha de erros e sucessos e a disseminação de boas práticas.
 * **Foco no interesse público, acessibilidade e equidade.**
 * **Respeito pela privacidade e proteção de dados.**

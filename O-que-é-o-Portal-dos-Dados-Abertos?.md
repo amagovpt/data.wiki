@@ -1,3 +1,5 @@
+![Portal dos Dados Abertos](https://github.com/amagovpt/data/blob/main/Capa_cdp_DadosAbertos_V4.jpg)
+
 O Portal de Dados Abertos (dados.gov.pt) é a principal plataforma nacional dedicada à disponibilização, partilha e reutilização de dados abertos da Administração Pública em formato aberto. Gerido pela ARTE, o portal tem como missão reforçar a transparência da AP - Administração Pública, promover a participação cívica e estimular a inovação através do livre acesso à informação. O portal agrega milhares de conjuntos de dados da AP, sector privado, academia e organizações da sociedade civil, tornando-os acessíveis a cidadãos, empresas, investigadores e entidades da A.P.
  
 O portal é uma infraestrutura de conhecimento e colaboração, através da qual diferentes setores podem encontrar oportunidades para gerar valor económico e social. Seja através do desenvolvimento de novos produtos e serviços, da melhoria das políticas públicas ou da criação de soluções baseadas em evidência, o portal contribui para uma administração mais eficiente, interoperável e orientada para o cidadão.

@@ -1,4 +1,4 @@
-![O que são os Dados Abertos?](https://github.com/amagovpt/data/blob/main/Capa_cdp_DadosAbertos_V5.jpg)
+![O que são os Dados Abertos?](https://github.com/amagovpt/data/blob/main/Capa_cdp_dadosabertos_V6.jpg)
 
 Dados abertos são dados disponibilizados de forma livre, acessível e reutilizável por qualquer pessoa, sem restrições de uso. O seu objetivo central é promover a transparência e permitir que os dados do setor público possam ser transformados em conhecimento, inovação e valor social ou económico.
  

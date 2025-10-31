@@ -1,4 +1,4 @@
-![Home da Comunidade de Prática dos Dados Abertos](https://github.com/amagovpt/data/blob/main/Capa_cdp_dadosabertos_V1.jpg)
+![Wiki](https://github.com/amagovpt/OOTS/blob/main/Wiki%20banner.png)
 
 Este wiki apresenta a Comunidade de Prática de Dados Abertos, um espaço digital em constante evolução onde o conhecimento, a partilha e a colaboração se entrelaçam para fortalecer a reutilização de dados na Administração Pública. Aqui, ideias emergem, práticas evoluem e o valor coletivo nasce da contribuição de cada membro.
 

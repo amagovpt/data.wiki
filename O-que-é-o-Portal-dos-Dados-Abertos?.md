@@ -7,4 +7,10 @@ O portal é uma infraestrutura de conhecimento e colaboração, através da qual
 O compromisso para com a qualidade, atualidade e interoperabilidade dos dados é um dos pilares do portal. A ARTE trabalha em estreita articulação com as entidades da Administração Pública, apoiando-as na publicação de dados abertos e na adoção de boas práticas. Com esta colaboração pretende-se que os dados sejam disponibilizados  em formatos técnicos normalizados, com licenças e metadados relevantes de forma a facilitar a sua efetiva reutilização por parte da comunidade de dados abertos em Portugal.
  
 O portal é também um espaço de partilha e aprendizagem contínua, onde se cruzam diferentes comunidades: a comunidade técnica, os organismos públicos, o setor privado e o meio académico. Iniciativas como webinars, desafios de inovação e programas de capacitação fortalecem a ligação entre os vários agentes e inspiram novas formas de colaboração.
+
 Através do dados.gov.pt, Portugal reforça o seu compromisso com os princípios da transparência, eficiência e inovação pública, promovendo um ecossistema de dados abertos sustentável e inclusivo. O portal é um reflexo do potencial transformador dos dados quando colocados ao serviço das pessoas, contribuindo para políticas mais informadas, empresas mais competitivas e uma sociedade mais participativa.
+
+<p align="center">
+  <a href="https://dados.gov.pt/pt/">
+    <img src="https://img.shields.io/badge/Portal%20dos%20Dados%20Abertos%20🌐-005aa7?style=for-the-badge&logo=data&logoColor=whit" alt="Portal Dados Abertos"/>
+  </a>

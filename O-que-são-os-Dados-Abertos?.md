@@ -7,5 +7,4 @@ No contexto da Administração Pública, os dados abertos permitem que os cidad�
 Para que sejam efetivos, os dados abertos devem obedecer a critérios de qualidade, coerência e interoperabilidade. Como tal, é importante garantir que os dados são atualizados com regularidade e publicados de modo a serem identificáveis e compreensíveis por diferentes públicos.
 
 <p align="center">
-  <atps://dados.gov.pt/
-    <img src="https://img.shields.io/badge/Portal%20dos%20Dados%20Abertos%20🌐-005aa7?style=for-the-badge&logo=&logoColor=white" alt="Portal dos Dados Abertos"/>
+  <a href="https://dados.govimg src="https://img.shields.io/badge/Portal%20dos%20Dados%20Abertos%20🌐-005aa7?style=for-the-badge&logo=data&logoColor=white" alt="Portal dos Dados Abertos"/>

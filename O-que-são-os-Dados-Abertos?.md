@@ -8,6 +8,6 @@ Para que sejam efetivos, os dados abertos devem obedecer a critérios de qualida
 
 <p align="center">
   <a href="https://dados.gov.pt/pt/">
-    <img src="https://img.shields.io/badge/Portal%20dos%20Dados%20Abertos%20🌐-005aa7?style=for-the-badge&logo=data&logoColor=whit" alt="Portal Dados Abertos"/>
+    <img src="https://img.shields.io/badge/Portal%20dos%20Dados%20Abertos%20🌐-0902a2?style=for-the-badge&logo=data&logoColor=whit" alt="Portal Dados Abertos"/>
   </a>
 

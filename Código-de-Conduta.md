@@ -42,24 +42,28 @@ Cada membro é responsável pela sua conduta e pelas consequências da sua parti
 **6. Moderação e dinamização**
 A comunidade de prática de Dados Abertos tem uma coordenação responsável pela dinamização das atividades, moderação das interações, apoio aos membros e garantia do alinhamento com os objetivos estratégicos da ARTE. Compete também à coordenação assegurar o cumprimento do Código de Conduta, promover um ambiente de trabalho colaborativo e inclusivo, e facilitar a comunicação entre os diversos intervenientes, incluindo organismos públicos, parceiros técnicos e entidades europeias. A coordenação atua com transparência, imparcialidade e espírito de serviço público.
 
-* 7. Consequências de violação
+**7. Consequências de violação**
+
 A coordenação da Comunidade de Prática reserva-se o direito de intervir em casos de violação deste código. As ações possíveis incluem:
 * Advertência em privado.
 * Suspensão temporária da participação na comunidade.
 * Exclusão permanente em casos graves ou reincidentes.
 
-**7. Participação Sustentável**
+**8. Participação Sustentável**
+
 Para garantir comunidades vivas e relevantes, recomenda-se que os membros:
 * Participem com regularidade proporcional à sua disponibilidade.
 * Contribuam para manter os espaços organizados (ex: nomear corretamente ficheiros, usar etiquetas/tags apropriadas).
 * Dediquem, quando possível, parte do seu tempo a acolher e integrar novos membros (ex: responder a dúvidas, indicar recursos úteis).
 
-**8. Cultura de feedback**
+**9. Cultura de feedback**
+
 A Comunidade valoriza uma cultura de feedback aberto, respeitoso e útil. Para isso:
 * O feedback deve ser construtivo, específico e respeitador;
 * Os erros são encarados como oportunidades de aprendizagem;
 * A crítica técnica deve ser separada da crítica pessoal;
 É valorizado o feedback sobre a própria Comunidade, incluindo sugestões de melhoria.
 
-**9. Atualização e melhoria contínua**
+**10. Atualização e melhoria contínua**
+
 Este Código será revisto periodicamente pela coordenação da Comunidade de Prática com base na experiência dos seus membros e nos seus contributos. Sugestões de melhoria podem ser enviadas diretamente aos elementos da coordenação.

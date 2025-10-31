@@ -2,7 +2,7 @@
 
 O Mosaico é um modelo comum para o desenvolvimento de serviços públicos digitais em Portugal. O seu propósito é simples: ajudar as equipas a criar serviços digitais mais ágeis, consistentes e centrados nas necessidades dos cidadãos e das empresas com uma abordagem partilhada e colaborativa.
 > 
-Desenvolvido e promovido pelo Centro de Competências Digitais da Administração Pública (TicAPP) da ARTE – Agência para a Reforma Tecnológica do Estado, I.P., este modelo comum baseia-se na reutilização de componentes e na adoção de padrões comuns e destina-se sobretudo a equipas técnicas, gestores de projeto, designers de serviços e decisores da Administração Pública que trabalham no desenho, implementação e evolução de serviços digitais. 
+Desenvolvido e promovido pelo Centro de Competências Digitais da Administração Pública (TicAPP) da Agência para a Reforma Tecnológica do Estado, IP. (ARTE), este modelo comum baseia-se na reutilização de componentes e na adoção de padrões comuns e destina-se sobretudo a equipas técnicas, gestores de projeto, designers de serviços e decisores da Administração Pública que trabalham no desenho, implementação e evolução de serviços digitais. 
 
 O Mosaico disponibiliza guias, recursos, componentes reutilizáveis e exemplos práticos que ajudam as equipas a adotar boas práticas e a acelerar o desenvolvimento de serviços digitais. 
 
@@ -18,12 +18,6 @@ Curiosidade despertada? Pode conhecer o Mosaico em detalhe, os seus princípios,
 <p align="center">
   <a href="https://mosaico.gov.pt">
     <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico%20🔍︎-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Saiba mais sobre o Mosaico"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://mosaico.gov.pt/areas-tecnicas/interoperabilidade">
-    <img src="https://img.shields.io/badge/Área%20técnica%20de%20interoperabilidade%20🛠-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Área técnica da interoperabilidade"/>
   </a>
 </p>
 

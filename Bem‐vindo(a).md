@@ -1,3 +1,5 @@
+![Bem-vindo(a) à Comunidade de Prática dos Dados Abertos](https://github.com/amagovpt/data/blob/main/Capa_cdp_dadosbertos_V2.jpg)
+
 A Comunidade de Prática de Dados Abertos é um espaço de colaboração dedicado à construção, partilha e aplicação de boas práticas no âmbito dos dados abertos em Portugal. Reúne profissionais, investigadores, entidades públicas e cidadãos para fomentar um ambiente transparente, acessível e inovador. Surge para promover uma abordagem coordenada à publicação, reutilização e governação dos dados abertos, incentivando serviços públicos mais eficientes e centrados no cidadão.
  
 O objetivo desta comunidade é apoiar o avanço da infraestrutura digital de dados abertos, facilitando a interoperabilidade entre portais e serviços digitais. Queremos gerar sinergias técnicas e institucionais que facilitem a interoperabilidade nacional e que contribuam para que os dados abertos se tornem um recurso estratégico para a inovação na Administração Pública.

@@ -1,0 +1,1 @@
+![Junte-se à Comunidade de Prática dos Dados Abertos](https://github.com/amagovpt/data/blob/main/CTA_cdp_dadosabertos_sabermais.jpg)

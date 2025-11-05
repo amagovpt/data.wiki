@@ -6,14 +6,14 @@ Este Código de Conduta estabelece os princípios orientadores da participação
 
 ## 1. Princípios fundamentais
 
-* **Respeito mútuo.** Todos os membros devem tratar-se com cortesia, consideração e empatia, independentemente da função, instituição ou experiência.
-* **Colaboração ativa.** Incentivamos a participação ativa, a escuta atenta e a contribuição construtiva para o bem comum.
-* **Ambiente seguro e inclusivo.** Este espaço é aberto a todas as pessoas, independentemente de género, etnia, religião, idade, orientação sexual, deficiência ou background técnico.
-* **Transparência e partilha.** Valorizamos e promovemos a documentação aberta, a partilha de erros e sucessos e a disseminação de boas práticas.
-* **Foco no interesse público, acessibilidade e equidade.**
-* **Respeito pela privacidade e proteção de dados.**
-* **Abertura à experimentação, mas com responsabilidade institucional.**
-* **Compromisso com a missão de promoção dos dados aberto da Administração Pública .** Todos os membros contribuem para a implementação bem-sucedida dos Dados Abertos nas entidades públicas, com enfoque no serviço público e no cidadão.
+**Respeito mútuo.** Todos os membros devem tratar-se com cortesia, consideração e empatia, independentemente da função, instituição ou experiência.
+**Colaboração ativa.** Incentivamos a participação ativa, a escuta atenta e a contribuição construtiva para o bem comum.
+**Ambiente seguro e inclusivo.** Este espaço é aberto a todas as pessoas, independentemente de género, etnia, religião, idade, orientação sexual, deficiência ou background técnico.
+**Transparência e partilha.** Valorizamos e promovemos a documentação aberta, a partilha de erros e sucessos e a disseminação de boas práticas.
+**Foco no interesse público, acessibilidade e equidade.**
+**Respeito pela privacidade e proteção de dados.**
+**Abertura à experimentação, mas com responsabilidade institucional.**
+**Compromisso com a missão de promoção dos dados aberto da Administração Pública .** Todos os membros contribuem para a implementação bem-sucedida dos Dados Abertos nas entidades públicas, com enfoque no serviço público e no cidadão.
 
 ## 2. Comportamentos esperados
 1. Participar de forma construtiva e com espírito de entreajuda.

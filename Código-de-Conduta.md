@@ -1,6 +1,6 @@
 ![Código de Conduta](https://github.com/amagovpt/OOTS/blob/main/C%C3%B3digo%20de%20Conduta%20banner.png)
 
-### Propósito
+## Propósito
 
 Este Código de Conduta estabelece os princípios orientadores da participação na Comunidade de Prática de Dados Abertos. Pretende assegurar um ambiente colaborativo, respeitador, inclusivo e produtivo, onde todos os membros se sintam valorizados e motivados a contribuir para o ecossistema de Dados Abertos e para a modernização digital da administração pública.
 

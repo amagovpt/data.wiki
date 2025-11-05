@@ -31,7 +31,7 @@ Este Código de Conduta estabelece os princípios orientadores da participação
 6. Utilizar os canais da comunidade de forma responsável e organizada.
 7. Garantir a acessibilidade e clareza dos conteúdos partilhados (exemplo: textos legíveis, uso de linguagem simples, descrição de imagens).
 
-### 3. Compromisso com a comunidade
+## 3. Compromisso com a comunidade
 
 Ao participar na comunidade de prática de Dados Abertos, cada membro compromete-se a cumprir este Código de Conduta e a contribuir para um espaço seguro, colaborativo e orientado para resultados de interesse público.
 

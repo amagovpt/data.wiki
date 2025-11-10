@@ -7,16 +7,8 @@ Não existe um formato definitivo ou uma estrutura permanente: os conteúdos ada
 Participar nesta comunidade de prática significa assumir um papel ativo na construção do ecossistema de dados abertos. Convidamo-lo(a) a explorar os recursos, intervir nas discussões e sugerir melhorias. Quanto mais diversa for a participação, mais robusta será a base de conhecimento que juntos construímos.
 
 <p align="center">
-  <a href="https://dados.gov.pt/pt/" target="_blank" style="
-    background-color: #0a02a2;
-    color: white;
-    padding: 12px 24px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    display: inline-block;
-  ">
-    Saiba mais sobre os Dados Abertos
+  <a href="https://dados.gov.pt/pt/" target="_blank">
+    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20os%20Dados%20Abertos-0a02a2?style=for-the-badge&logoColor=white" alt="Saiba mais sobre os Dados Abertos">
   </a>
 </p>
 
